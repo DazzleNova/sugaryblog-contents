@@ -92,7 +92,7 @@ texture:
   enable: true
   # 默认纹理预设 | Default texture preset
   # none, starlight, cyber-dots, topography, geometric, sakura
-  defaultPreset: "starlight"
+  defaultPreset: "geometric"
   # 默认纹理浓度，建议范围 0.05 到 0.25 | Default texture opacity, recommended range 0.05-0.25
   defaultOpacity: 0.12
   # 是否启用背景微动效，开启减弱动效时会自动保持静止
