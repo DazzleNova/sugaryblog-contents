@@ -11,25 +11,25 @@
 # ── 站点全局基础信息 | Global Site Metadata ───────────────
 
 # 站点发布地址，必须以斜杠结尾 | Site URL, must end with a slash
-site: "https://shirone.mysqil.com/"
+site: "https://sugaryblog.vercel.app/"
 
 # 站点子路径，若部署在根目录保持 "/" 即可 | Site base path; keep "/" if deployed at root
 base: "/"
 
 # 站点标题与副标题 | Site title and subtitle
-title: "Shirone"
-subtitle: "A Material 3 anime blog"
+title: "Sweetly's Sugary Blog"
+subtitle: "An experimental second blog filled with the same sweetness."
 
 # 站点语言代码 | Site language code
 # 示例 | Examples: zh_CN, en, ja
-lang: "zh_CN"
+lang: "en"
 
 # 站点时区（IANA 时区名称） | Site timezone (IANA timezone name)
 # 示例 | Examples: Asia/Shanghai, Asia/Tokyo, America/New_York
 # 用于精确解析文章发布时间（publishedAt、updatedAt）并统一文章排序与归档日期
 #
 # Used to parse post times (publishedAt, updatedAt) and unify post sorting and archives
-timeZone: "Asia/Shanghai"
+timeZone: "America/New_York"
 
 # ── 顶栏排版与显示设置 | Top Bar & Display Settings ────────
 
@@ -62,11 +62,11 @@ themeColor:
   # 默认主题色相，范围 0 到 360，默认 315 为粉紫色
   #
   # Default theme hue, range 0-360; 315 is pink-purple
-  hue: 315
+  hue: 350
   # 是否对访客固定主题色，设为 true 则隐藏前台取色器
   #
   # Fix theme color for visitors; true hides the color picker
-  fixed: false
+  fixed: true
   # 配色风格模式 | Color style mode
   # tonalSpot, vibrant, content, expressive, rainbow, fruitSalad,
   # monochrome, neutral, fidelity
@@ -84,7 +84,7 @@ wallpaperMode:
   # Initial default background
   # ├─ banner : Banner wallpaper
   # └─ none   : Solid color only
-  defaultMode: "banner"
+  defaultMode: "none"
 
 # 页面背景纹理系统 | Page background texture system
 texture:
@@ -122,7 +122,7 @@ banner:
   # 首页横幅文字 | Home page banner text
   homeText:
     enable: true
-    title: "Shirone"
+    title: "Sweetly's Sugary Blog"
     # 副标题列表，支持配置多条用于打字机切换 | Subtitle list; multiple entries cycle with typewriter effect
     subtitle:
       - "特別なことはないけど、君がいると十分です"
