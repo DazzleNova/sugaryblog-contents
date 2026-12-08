@@ -12,8 +12,8 @@
 avatar: "assets/images/demo-avatar.webp"
 
 # 昵称与个人签名 | Nickname and personal signature
-name: "Shirone"
-bio: "The rain remembers what the sky forgot to say."
+name: "Sweetly"
+bio: "I'm just a girl on the internet that likes to create personal websites for fun."
 
 # 社交平台链接列表
 # 图标支持 Iconify 图标库名称，例如 fa7-brands:xxx、simple-icons:xxx、material-symbols:xxx
@@ -21,12 +21,12 @@ bio: "The rain remembers what the sky forgot to say."
 # Social platform links
 # Icons support Iconify library names, e.g. fa7-brands:xxx, simple-icons:xxx, material-symbols:xxx
 links:
-  - name: "Twitter"
-    icon: "fa7-brands:twitter"
-    url: "https://twitter.com"
-  - name: "Steam"
-    icon: "fa7-brands:steam"
-    url: "https://store.steampowered.com"
-  - name: "GitHub"
-    icon: "fa7-brands:github"
-    url: "https://github.com/LyraVoid/Shirone"
+  - name: "Website"
+    icon: "mingcute:earth-4-line"
+    url: "https://gleefullysweet.heliohost.us"
+  - name: "Pixiv"
+    icon: "fa7-brands:pixiv"
+    url: "#"
+  - name: "Misskey"
+    icon: "mingcute:misskey-fill"
+    url: "https://github.com/DazzleNova"
