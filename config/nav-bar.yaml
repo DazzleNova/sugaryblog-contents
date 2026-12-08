@@ -17,32 +17,32 @@ links:
   #
   # Built-in presets using localized titles and icons
   - preset: Home
-  - preset: Archive
+  - preset: About
 
   # 2. 下拉子菜单分组 | Dropdown submenu groups
-  - name: "链接"
+  - name: "Links"
     icon: "material-symbols:link-rounded"
     children:
       - preset: Friends
       - preset: Compass
 
-  - name: "我的"
+  - name: "Blog"
     icon: "material-symbols:person-outline-rounded"
     children:
+      - preset: Archive
       - preset: Moments
       - preset: Anime
       - preset: Albums
 
-  - name: "关于"
+  - name: "Personal"
     icon: "material-symbols:info-outline-rounded"
     children:
-      - preset: About
       - preset: Skills
       - preset: Projects
       - preset: Devices
       - preset: Timeline
 
-  - name: "更多"
+  - name: "Blog"
     icon: "material-symbols:more-horiz"
     children:
       - preset: Categories
