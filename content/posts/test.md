@@ -14,4 +14,4 @@ draft: false
 comment: false
 ---
 
-This is a test post to test deployment in Vercel.
+This is a test post to see if deployment to vercel is successful.
