@@ -22,10 +22,10 @@ bio: "I'm just a girl on the internet that likes to create personal websites for
 # Icons support Iconify library names, e.g. fa7-brands:xxx, simple-icons:xxx, material-symbols:xxx
 links:
   - name: "Website"
-    icon: "mingcute:earth-4-line"
+    icon: "fa-solid:globe-americas"
     url: "https://gleefullysweet.heliohost.us"
   - name: "Pixiv"
-    icon: "fa7-brands:pixiv"
+    icon: "fa6-brands:pixiv"
     url: "https://pixiv.net"
   - name: "Misskey"
     icon: "simple-icons:misskey"
