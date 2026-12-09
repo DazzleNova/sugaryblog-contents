@@ -20,35 +20,38 @@ links:
   - preset: About
 
   # 2. 下拉子菜单分组 | Dropdown submenu groups
-  - name: "Links"
-    icon: "material-symbols:link-rounded"
-    children:
-      - preset: Friends
-      - preset: Compass
-
-  - name: "Blog"
-    icon: "material-symbols:person-outline-rounded"
+    - name: "Blog"
+    icon: "material-symbols:book-2-outline-rounded"
     children:
       - preset: Archive
+      - preset: Categories
+      - preset: Tags
       - preset: Moments
       - preset: Anime
       - preset: Albums
 
   - name: "Personal"
-    icon: "material-symbols:info-outline-rounded"
+    icon: "material-symbols:person-outline-rounded"
     children:
       - preset: Skills
       - preset: Projects
       - preset: Devices
       - preset: Timeline
 
-  - name: "Blog"
+  - name: "Links"
+    icon: "material-symbols:link-rounded"
+    children:
+      - preset: Friends
+      - preset: Compass
+
+  - name: "More"
     icon: "material-symbols:more-horiz"
     children:
-      - preset: Categories
-      - preset: Tags
+      - name: "To Do List"
+        url: "/todo"
+        icon: "material-symbols:edit-document-outline-rounded"
       # 3. 自定义外部链接示例 | Custom external link example
-      - name: "GitHub 源码"
+      - name: "Test"
         url: "https://github.com/LyraVoid/Shirone"
         icon: "fa7-brands:github"
         external: true
