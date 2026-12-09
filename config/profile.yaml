@@ -21,11 +21,11 @@ bio: "I'm just a girl on the internet that likes to create personal websites for
 # Social platform links
 # Icons support Iconify library names, e.g. fa7-brands:xxx, simple-icons:xxx, material-symbols:xxx
 links:
-  - name: "Website"
-    icon: "fa-solid:globe-americas"
+  - name: "My Website"
+    icon: "material-symbols:globe"
     url: "https://gleefullysweet.heliohost.us"
   - name: "Pixiv"
-    icon: "fa6-brands:pixiv"
+    icon: "simple-icons:pixiv"
     url: "https://pixiv.net"
   - name: "Misskey"
     icon: "simple-icons:misskey"
