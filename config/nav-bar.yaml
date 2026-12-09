@@ -47,9 +47,6 @@ links:
   - name: "More"
     icon: "material-symbols:more-horiz"
     children:
-      - name: "To Do List"
-        url: "/todo/"
-        icon: "material-symbols:edit-document-outline-rounded"
       # 3. 自定义外部链接示例 | Custom external link example
       - name: "Test"
         url: "https://github.com/LyraVoid/Shirone"
