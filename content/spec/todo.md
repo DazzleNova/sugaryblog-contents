@@ -17,3 +17,7 @@ and I want to keep a list here so I can remember what to add here and what to do
 - [ ] Change sidebar icon
 - [ ] Add valid links
 - [ ] Change sidebar description *(the current one I made is fine, but will change at a later date)*
+
+### Extra Content
+
+- [ ] Add links to other websites I made
