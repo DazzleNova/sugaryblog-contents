@@ -33,6 +33,7 @@ links:
     children:
       - preset: Devices
       - preset: Anime
+      - preset: Games
       - preset: Albums
       
 
@@ -46,7 +47,7 @@ links:
     icon: "material-symbols:more-horiz"
     children:
       # 3. 自定义外部链接示例 | Custom external link example
-      - preset: "ToDo"
+      - preset: ToDo
       - name: "Test"
         url: "https://github.com/LyraVoid/Shirone"
         icon: "fa7-brands:github"
