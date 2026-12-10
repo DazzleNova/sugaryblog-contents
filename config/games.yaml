@@ -20,29 +20,34 @@ enable: true
 # Categories with no entries auto-hide, so you can safely keep unused ones
 categories:
   - key: "open-world"
-    label: "开放世界"
+    label: "Open World"
     icon: "material-symbols:explore-outline-rounded"
-    description: "广袤世界的探索与冒险"
+    description: "Games that make you explore an open world."
 
   - key: "sandbox"
-    label: "沙盒建造"
+    label: "Sandbox"
     icon: "material-symbols:widgets-rounded"
     description: "自由建造与生存创造"
 
   - key: "rpg"
-    label: "角色扮演"
+    label: "Roleplaying"
     icon: "material-symbols:shield-outline-rounded"
     description: "剧情驱动的角色扮演"
 
   - key: "action"
-    label: "动作格斗"
+    label: "Action"
     icon: "material-symbols:swords-outline-rounded"
     description: "动作、射击与格斗"
 
   - key: "casual"
-    label: "休闲派对"
+    label: "Casual"
     icon: "material-symbols:extension-outline-rounded"
-    description: "轻松休闲与聚会游戏"
+    description: "Games that aren't intense while playing, like puzzle, life/farming simulators, etc. "
+    
+  - key: "music"
+    label: "Rhythm Games"
+    icon: "material-symbols:extension-outline-rounded"
+    description: "Video games that relates to music and pressing to the beat."
 
 # 可选临时禁用的游戏 ID 清单 | Optional list of temporarily disabled game IDs
 # disabledIds: []
