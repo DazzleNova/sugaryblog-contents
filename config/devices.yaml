@@ -18,24 +18,24 @@ enable: true
 # Device category list; array order determines top filter tab order
 categories:
   - key: "desk"
-    label: "桌面工作站"
+    label: "Desktop"
     icon: "material-symbols:desktop-windows-outline-rounded"
-    description: "生产力与开发主力工作台"
+    description: "Stuff I used on my desktop"
 
   - key: "mobile"
-    label: "移动便携"
+    label: "Mobile Devices"
     icon: "material-symbols:phone-iphone"
-    description: "随身电子设备与便携数码"
+    description: "Mobile devices I use"
 
   - key: "audio"
-    label: "影音音频"
+    label: "Audio"
     icon: "material-symbols:headphones-rounded"
-    description: "耳机、音响与音频器材"
+    description: "Audio devices I frequently use"
 
   - key: "peripheral"
-    label: "外设配件"
+    label: "Accessories"
     icon: "material-symbols:keyboard-outline-rounded"
-    description: "键盘、鼠标与桌面配件"
+    description: "Accessories I use on my desktop, mobile devices, and other stuff"
 
 # 可选临时禁用的设备 ID 清单 | Optional list of temporarily disabled device IDs
 # disabledIds: []
