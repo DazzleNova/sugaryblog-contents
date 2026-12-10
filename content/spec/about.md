@@ -7,7 +7,6 @@ description: "An introduction about me and my website!"
 
 **Late 20s ♡ Female ♡ Artist and Writer(as a hobby)**
 
----
 
 Hello, I'm Sweetly. I enjoy things that are related to art. From visual art like traditional/digital drawings and photography, to music and writing. I also enjoy creating websites for myself and have been doing so for almost 20 years.
 
