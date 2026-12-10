@@ -20,23 +20,21 @@ links:
   - preset: About
 
   # 2. 下拉子菜单分组 | Dropdown submenu groups
-    - name: "Blog"
+  - name: "Blog"
     icon: "material-symbols:book-2-outline-rounded"
     children:
       - preset: Archive
       - preset: Categories
       - preset: Tags
       - preset: Moments
-      - preset: Anime
-      - preset: Albums
-
+      
   - name: "Personal"
     icon: "material-symbols:person-outline-rounded"
     children:
-      - preset: Skills
-      - preset: Projects
       - preset: Devices
-      - preset: Timeline
+      - preset: Anime
+      - preset: Albums
+      
 
   - name: "Links"
     icon: "material-symbols:link-rounded"
