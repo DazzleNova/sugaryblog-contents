@@ -12,6 +12,8 @@ and I want to keep a list here so I can remember what to add here and what to do
 - [ ] Add full Anime watchlist *(to use instead of relying on Anilist)*
 - [ ] Add devices to respective page *(Mainly digital art tools)*
 - [ ] Add images to galleries *(Mostly my old edits from 2011 to current)*
+- [ ] Add games list, and make it visible in navbar
+- [ ] Make this place more of an archive to my main website and replacement for external services
 
 ### Sidebar Content
 - [ ] Change sidebar icon
