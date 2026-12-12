@@ -30,20 +30,21 @@ export interface GameItem {
 
 export const gamesData: GameItem[] = [
 	{
-		id: "nte-neverness-to-everness",
-		name: "NTE: Neverness to Everness",
-		developer: "Hotta Studio",
-		category: "open-world",
+		id: "azure-reflections",
+		name: "Azure Reflections",
+		developer: "Phoenixx",
+		category: "action",
+		cover: "https://i.postimg.cc/TPMW3j1W/q-Gp-Zb-TRBUMa-TKk83Jl-Ri-Pu-QL-png.jpg"
 		status: "playing",
 		icon: "material-symbols:explore-outline-rounded",
 		rating: 4.5,
-		hours: 86,
-		platform: "PC",
-		year: "2026",
-		tags: ["Open World", "Urban", "Supernatural"],
+		hours: 26,
+		platform: "Switch",
+		year: "2018",
+		tags: ["Danmaku", "Side Scrolling", "Supernatural"],
 		description:
-			"都市超自然开放世界 RPG。作为能感知人与异象「波纹」的异能者，加入 E.T.D 第六小队，调查城市中的怪奇事件。",
-		link: "https://yh.wanmei.com/main.html",
+			"Horizontal Danmaku action game based on the Touhou Project by Team Shanghai Alice.",
+		link: "https://www.nintendo.com/us/store/products/azure-reflections-switch/",
 		featured: true,
 	},
 	{
