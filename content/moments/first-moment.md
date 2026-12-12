@@ -1,9 +1,9 @@
 ---
-published: 2026-08-27 12:00:00
+published: 2026-12-09 12:00:00
 location: "In dream land"
 mood: "material-symbols:sentiment-satisfied-outline-rounded"
 tags:
-  - "daily"
+  - "meta"
 pinned: true
 draft: false
 ---
