@@ -27,22 +27,22 @@ categories:
   - key: "sandbox"
     label: "Sandbox"
     icon: "material-symbols:widgets-rounded"
-    description: "自由建造与生存创造"
+    description: "Building and crafting creative worlds"
 
   - key: "rpg"
     label: "Roleplaying"
     icon: "material-symbols:shield-outline-rounded"
-    description: "剧情驱动的角色扮演"
+    description: "Either action or turn-based roleplaying games"
 
   - key: "action"
     label: "Action"
     icon: "material-symbols:swords-outline-rounded"
-    description: "动作、射击与格斗"
+    description: "Action, fighting, shooters, etc."
 
   - key: "casual"
     label: "Casual"
     icon: "material-symbols:extension-outline-rounded"
-    description: "Games that aren't intense while playing, like puzzle, life/farming simulators, etc. "
+    description: "Not intense gaming, like puzzles, life/farming simulators, etc. "
     
   - key: "music"
     label: "Rhythm Games"
