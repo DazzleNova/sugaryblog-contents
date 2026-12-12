@@ -34,9 +34,9 @@ export const gamesData: GameItem[] = [
 		name: "Azure Reflections",
 		developer: "Phoenixx",
 		category: "action",
-		cover: "https://i.postimg.cc/TPMW3j1W/q-Gp-Zb-TRBUMa-TKk83Jl-Ri-Pu-QL-png.jpg"
+		cover: "https://i.postimg.cc/TPMW3j1W/q-Gp-Zb-TRBUMa-TKk83Jl-Ri-Pu-QL-png.jpg",
 		status: "playing",
-		icon: "material-symbols:explore-outline-rounded",
+		icon: "material-symbols:swords-outline-rounded",
 		rating: 4.5,
 		hours: 26,
 		platform: "Switch",
