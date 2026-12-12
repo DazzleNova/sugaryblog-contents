@@ -1,5 +1,5 @@
 ---
-published: 2026-12-09 12:00:00
+published: 2026-12-09
 location: "In dream land"
 mood: "material-symbols:sentiment-satisfied-outline-rounded"
 tags:
