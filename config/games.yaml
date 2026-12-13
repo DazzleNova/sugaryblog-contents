@@ -46,7 +46,7 @@ categories:
     
   - key: "music"
     label: "Rhythm Games"
-    icon: "material-symbols:extension-outline-rounded"
+    icon: "material-symbols:music-note-2-rounded"
     description: "Video games that relates to music and pressing to the beat."
 
 # 可选临时禁用的游戏 ID 清单 | Optional list of temporarily disabled game IDs
