@@ -61,7 +61,7 @@ export const gamesData: GameItem[] = [
 		year: "2020",
 		tags: ["Puzzle", "Rhythm", "Music", "Touhou", "Fan Game(Touhou)"],
 		description:
-			"A competitive rhythm based action puzzle game developed and published by Taito. It is an officially licensed fan game of The Touhou Project where its gameplay is similar to the likes of Puzzle Bobble, another game Taito created. ",
+			"A competitive rhythm based action puzzle game developed and published by Taito. It is an officially licensed fan game of The Touhou Project where its gameplay is similar to the likes of Puzzle Bobble, another game Taito created. One of my most favorite rhythm games. Played the story mode in one sitting. ",
 		link: "https://www.taito.co.jp/en/touhouSB",
 	},
 	{
@@ -69,15 +69,16 @@ export const gamesData: GameItem[] = [
 		name: "Minecraft",
 		developer: "Mojang Studios",
 		category: "sandbox",
+		cover:"assets/images/apps.60323.14294656681058683.4d17bdd8-7026-429a-846f-cf7836bc9e56.jpg",
 		status: "playing",
 		icon: "material-symbols:widgets-rounded",
 		rating: 5,
-		hours: 420,
+		hours: 100,
 		platform: "PC",
 		year: "2011",
 		tags: ["Sandbox", "Survival", "Building"],
 		description:
-			"方块世界沙盒游戏。挖掘、合成、建造，在程序生成的世界里生存闯荡——独自一人，或与朋友一起。",
+			"Popular sandbox and survival game developed by Mojang. I frequently played this game from 2015-2018, then started to play it less from 2019 onwards. I have fond memories playing this game during high school.",
 		link: "https://www.minecraft.net/",
 	},
 ];
