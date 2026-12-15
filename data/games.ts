@@ -32,7 +32,7 @@ export const gamesData: GameItem[] = [
 	{
 		id: "azure-reflections",
 		name: "Azure Reflections",
-		developer: "Phoenixx",
+		developer: "Souvenier Circ.",
 		category: "action",
 		cover: "assets/images/qGpZbTRBUMaTKk83JlRiPuQL.png.jpg",
 		status: "playing",
@@ -43,7 +43,7 @@ export const gamesData: GameItem[] = [
 		year: "2018",
 		tags: ["Danmaku", "Side Scrolling", "Touhou", "Fan Game(Touhou)", "Supernatural"],
 		description:
-			"Horizontal Danmaku action game based on the Touhou Project by Team Shanghai Alice.",
+			"Horizontal Danmaku action game based on the Touhou Project by Team Shanghai Alice. Originally released in 2012 as 舞華蒼魔鏡 ～ Uniting Barrage Action. This is the first Touhou game I played. First played it in 2020. ",
 		link: "https://www.nintendo.com/us/store/products/azure-reflections-switch/",
 		featured: true,
 	},
@@ -63,6 +63,23 @@ export const gamesData: GameItem[] = [
 		description:
 			"A competitive rhythm based action puzzle game developed and published by Taito. It is an officially licensed fan game of The Touhou Project where its gameplay is similar to the likes of Puzzle Bobble, another game Taito created. One of my most favorite rhythm games. Played the story mode in one sitting. ",
 		link: "https://www.taito.co.jp/en/touhouSB",
+	},
+	{
+		id: "iavt-colorful",
+		name: "IA/VT COLORFUL",
+		developer: "Marvelous",
+		category: "music",
+		cover: "assets/images/zp-31275_IA-VT-Colorful_2015_02-24-15_003.jpg",
+		status: "playing",
+		icon: "material-symbols:music-note-2-rounded",
+		rating: 4.8,
+		hours: 30,
+		platform: "PS VITA",
+		year: "2015",
+		tags: ["Rhythm", "Music", "VOCALOID"],
+		description:
+			"A colorful rhythm game on the PS VITA created by Marvelous that centers the VOCALOID character, IA. A great selection of music tracks that became new favorites to listen to. Personally, my favorite rhythm game besides Project DIVA(up to F2nd) and Touhou Spell Bubble. I also have the Crystal Box limited edition since its release that includes a lot of nice stuff.",
+		link: "https://ia-vt.marv.jp/",
 	},
 	{
 		id: "minecraft",
