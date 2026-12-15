@@ -87,7 +87,7 @@ export const gamesData: GameItem[] = [
 		developer: "Chunsoft",
 		category: "rpg",
 		cover:"",
-		status: "playing",
+		status: "completed",
 		icon: "material-symbols:shield-outline-rounded",
 		rating: 5,
 		hours: 190,
