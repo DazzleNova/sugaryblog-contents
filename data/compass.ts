@@ -34,7 +34,7 @@ export const compassData: CompassShelf[] = [
 			},
 			{
 				label: "Test Link",
-				href: "/",
+				href: "https://lite.duckduckgo.com",
 				note: "This is a test link",
 				icon: "material-symbols:favorite-rounded",
 			},
@@ -47,16 +47,16 @@ export const compassData: CompassShelf[] = [
 		blurb: "This is a test.",
 		entries: [
 			{
-				label: "Test",
-				href: "/",
-				note: "Test link",
-				icon: "material-symbols:favorite-rounded",
+				label: "GitHub",
+				href: "https://github.com",
+				note: "The website for many repositories for free and open source software.",
+				icon: "fa6-brands:github-alt",
 			},
 			{
-				label: "Test",
-				href: "/",
-				note: "Test link",
-				icon: "material-symbols:favorite-rounded",
+				label: "Astro",
+				href: "https://astro.build",
+				note: "The framework this website is built from.",
+				icon: "meteor-icons:astro",
 			},
 		],
 	},
