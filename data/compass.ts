@@ -21,22 +21,62 @@ export interface CompassShelf {
 
 export const compassData: CompassShelf[] = [
 	{
-		key: "dev",
-		name: "开发常用",
+		key: "my-sites",
+		name: "My Websites",
 		icon: "material-symbols:code-rounded",
-		blurb: "日常编码与查阅文档的核心导航",
+		blurb: "Here's all the websites I currently own and are active. This doesn't include smaller fansites that are already on my main site.",
 		entries: [
 			{
-				label: "GitHub",
-				href: "https://github.com",
-				note: "全球领先的开源代码托管平台",
-				icon: "fa7-brands:github",
+				label: "GleefullySweet",
+				href: "https://gleefullysweet.heliohost.us/",
+				note: "My main personal hub for everything I create. Here, I store my original writing, fanpages, my blog, and more!",
+				icon: "material-symbols:kid-star-rounded",
 			},
 			{
-				label: "MDN Web Docs",
-				href: "https://developer.mozilla.org",
+				label: "Test Link",
+				href: "/",
 				note: "权威的现代前端技术标准文档",
-				icon: "material-symbols:menu-book-rounded",
+				icon: "material-symbols:favorite-rounded",
+			},
+		],
+	},
+	{
+		key: "test",
+		name: "Test",
+		icon: "material-symbols:code-rounded",
+		blurb: "This is a test.",
+		entries: [
+			{
+				label: "Test",
+				href: "/",
+				note: "Test link",
+				icon: "material-symbols:favorite-rounded",
+			},
+			{
+				label: "Test",
+				href: "/",
+				note: "Test link",
+				icon: "material-symbols:favorite-rounded",
+			},
+		],
+	},
+	{
+		key: "test2",
+		name: "Test",
+		icon: "material-symbols:code-rounded",
+		blurb: "This is a test.",
+		entries: [
+			{
+				label: "Test",
+				href: "/",
+				note: "Test link",
+				icon: "material-symbols:favorite-rounded",
+			},
+			{
+				label: "Test",
+				href: "/",
+				note: "Test link",
+				icon: "material-symbols:favorite-rounded",
 			},
 		],
 	},
