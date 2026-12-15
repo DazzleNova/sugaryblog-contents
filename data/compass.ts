@@ -23,7 +23,7 @@ export const compassData: CompassShelf[] = [
 	{
 		key: "my-sites",
 		name: "My Websites",
-		icon: "material-symbols:code-rounded",
+		icon: "material-symbols:kid-star-rounded",
 		blurb: "Here's all the websites I currently own and are active. This doesn't include smaller fansites that are already on my main site.",
 		entries: [
 			{
@@ -41,22 +41,42 @@ export const compassData: CompassShelf[] = [
 		],
 	},
 	{
-		key: "test",
-		name: "First Test Shelf",
+		key: "favs",
+		name: "Favorite Websites",
+		icon: "material-symbols:favorite-rounded",
+		blurb: "Some of my favorite places I frequent",
+		entries: [
+			{
+				label: "Fav Site",
+				href: "https://lite.duckduckgo.com",
+				note: "My favorite website!",
+				icon: "material-symbols:favorite-rounded",
+			},
+			{
+				label: "Fav Site",
+				href: "https://lite.duckduckgo.com",
+				note: "My favorite website!",
+				icon: "material-symbols:favorite-rounded",
+			},
+		],
+	},
+	{
+		key: "dev",
+		name: "Coding Stuff",
 		icon: "material-symbols:code-rounded",
-		blurb: "This is a test.",
+		blurb: "Websites that I go on for dev related things.",
 		entries: [
 			{
 				label: "GitHub",
 				href: "https://github.com",
 				note: "The website for many repositories for free and open source software.",
-				icon: "fa6-brands:github-alt",
+				icon: "simple-icons:refinedgithub",
 			},
 			{
 				label: "Astro",
 				href: "https://astro.build",
 				note: "The framework this website is built from.",
-				icon: "meteor-icons:astro",
+				icon: "simple-icons:astro",
 			},
 		],
 	},
