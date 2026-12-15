@@ -44,7 +44,7 @@ export const compassData: CompassShelf[] = [
 		key: "favs",
 		name: "Favorite Websites",
 		icon: "material-symbols:favorite-rounded",
-		blurb: "Some of my favorite places I frequent",
+		blurb: "Some of my favorite places I frequent.",
 		entries: [
 			{
 				label: "Fav Site",
@@ -54,8 +54,8 @@ export const compassData: CompassShelf[] = [
 			},
 			{
 				label: "Fav Site",
-				href: "https://lite.duckduckgo.com",
-				note: "My favorite website!",
+				href: "https://duckduckgo.com",
+				note: "My other favorite website!",
 				icon: "material-symbols:favorite-rounded",
 			},
 		],
