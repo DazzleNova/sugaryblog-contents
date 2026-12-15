@@ -60,24 +60,4 @@ export const compassData: CompassShelf[] = [
 			},
 		],
 	},
-	{
-		key: "test2",
-		name: "Second Test Shelf",
-		icon: "material-symbols:code-rounded",
-		blurb: "This is a test.",
-		entries: [
-			{
-				label: "Test",
-				href: "/",
-				note: "Test link",
-				icon: "material-symbols:favorite-rounded",
-			},
-			{
-				label: "Test",
-				href: "/",
-				note: "Test link",
-				icon: "material-symbols:favorite-rounded",
-			},
-		],
-	},
 ];
