@@ -82,6 +82,23 @@ export const gamesData: GameItem[] = [
 		link: "https://ia-vt.marv.jp/",
 	},
 	{
+		id: "pmd-explorers-of-time",
+		name: "Pokemon Mystery Dungeon: Explorers of Time",
+		developer: "Chunsoft",
+		category: "rpg",
+		cover:"",
+		status: "playing",
+		icon: "material-symbols:shield-outline-rounded",
+		rating: 5,
+		hours: 190,
+		platform: "Nintendo DS",
+		year: "2007",
+		tags: ["Pokemon", "Spin off", "Roguelike", "RPG"],
+		description:
+			"A roguelike spin off to the Pokemon franchise that was released in 2007 Japan, and 2008 in the US. I have really happy memories playing this one in middle school back in 2011. I loved the game so much, I made my own fanfic series based on it that I unfortunately never finished.",
+		link: "https://www.pokemon.com/us/pokemon-video-games/pokemon-mystery-dungeon-explorers-of-time-and-pokemon-mystery-dungeon-explorers-of-darkness",
+	},
+	{
 		id: "minecraft",
 		name: "Minecraft",
 		developer: "Mojang Studios",
