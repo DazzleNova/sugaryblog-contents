@@ -9,7 +9,7 @@
 # 头像路径，支持以 "/" 开头的绝对路径、相对路径或外部网络链接
 #
 # Avatar path; supports absolute paths starting with "/", relative paths, or external URLs
-avatar: "assets/images/demo-avatar.webp"
+avatar: "assets/images/f3fd6b5c40e03465f8bf5abceb9ce095.jpg"
 
 # 昵称与个人签名 | Nickname and personal signature
 name: "Sweetly"
